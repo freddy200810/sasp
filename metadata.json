@@ -1,0 +1,6 @@
+{
+  "name": "SASP METRO — Portail Opérationnel",
+  "description": "Plateforme administrative et opérationnelle de la Métropolitaine Unité d'Intervention (METRO) du San Andreas State Police.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
